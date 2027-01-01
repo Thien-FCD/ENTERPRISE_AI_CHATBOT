@@ -1,0 +1,2 @@
+// Responsibility: authenticate requests.
+export {};
